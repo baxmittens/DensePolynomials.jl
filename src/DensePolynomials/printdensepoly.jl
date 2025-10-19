@@ -97,6 +97,6 @@ function show(io::IO, p::DensePoly)
     print(io, ')')
 end
 
-function showcompact(io::IO, p::DensePoly)
-    print(io, string(p))
-end
+#function showcompact(io::IO, p::DensePoly)
+#    print(io, string(p))
+#end

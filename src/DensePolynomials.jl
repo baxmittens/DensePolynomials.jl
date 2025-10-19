@@ -8,7 +8,7 @@ const FEInt = Int
 const FESmInt = Int16
 const FESmUInt = UInt16
 
-import Base: *, +, ^, /, -, size, show, string, convert, showcompact, transpose
+import Base: *, +, ^, /, -, size, show, string, convert, transpose
 import StaticArrays: SVector, SMatrix
 #import ..evaluate, ..deg, ..diff
 
