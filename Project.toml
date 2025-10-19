@@ -1,0 +1,7 @@
+authors = ["Max <max.bittens@gmx.de>"]
+name = "DensePolynomials"
+uuid = "4caa147c-24d7-11e9-04f8-b31ba1333eda"
+version = "0.1.19"
+
+[deps]
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
